@@ -405,8 +405,8 @@
 
 \newcommand{\orientadorname}{Orientador}
 \newcommand{\orientadoraname}{Orientadora}
-\newcommand{\coorientadorname}{Co-orientador}
-\newcommand{\coorientadoraname}{Co-orientadora}
+\newcommand{\coorientadorname}{Coorientador}
+\newcommand{\coorientadoraname}{Coorientadora}
 \newcommand\imprimeFolhaRosto{
     \newpage
     \begin{center}       
