@@ -376,10 +376,12 @@
 	
 	    \vfill
 	
-	    \LARGE\textbf{\MakeUppercase\@title}%
+	    % o título (e subtítulo) da capa usa espaçamento 1,5 entre linhas
+	    {\linespread{1.5}\LARGE\textbf{\MakeUppercase\@title}%
 	    \ifthenelse{\equal{\@subtitle}{\@empty}}% verifica se tem subtitulo
 	    {}% se nao tiver, não faz nada
-	    {\LARGE: {\MakeUppercase\@subtitle}} % subtitulo da monografia
+	    {: {\MakeUppercase\@subtitle}}% subtitulo da monografia
+	    \par}
 	    
 	    \ifthenelse{\equal{\@edicao}{\@empty}}% verifica se tem edicao
 	    {}{\large\@edicao}                           % se tiver, imprime
