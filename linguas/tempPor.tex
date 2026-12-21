@@ -1,11 +1,15 @@
 % Adaptando os nomes das seções
-\addto\captionsbrazil{
+\addto\captionsbrazilian{
 	\renewcommand{\chaptername}{Seção}
 	\renewcommand{\subsectionname}{Seção}
 	\renewcommand{\subsubsectionname}{Seção}
 }
-\addto\extrasbrazil{
+\addto\extrasbrazilian{
+	\def\figureautorefname{Figura}
+	\def\tableautorefname{Tabela}
+	\def\equationautorefname{Equação}
 	\renewcommand{\chapterautorefname}{Seção}
+	\renewcommand{\sectionautorefname}{Seção}
 	\renewcommand{\subsectionautorefname}{Seção}
 	\renewcommand{\subsubsectionautorefname}{Seção}
 }
