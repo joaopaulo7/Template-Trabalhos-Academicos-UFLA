@@ -631,7 +631,7 @@
      %
      \noindent%
      \includegraphics[%
-     height=279mm,%
+     height=297mm,%
      width=210mm,%
      ]{\@arquivoFolhaAprovacao}
      \endgroup%
